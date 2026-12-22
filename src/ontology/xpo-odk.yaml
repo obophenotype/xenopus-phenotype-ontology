@@ -4,6 +4,9 @@ github_org: obophenotype
 repo: xenopus-phenotype-ontology
 report_fail_on: ERROR
 git_main_branch: master
+workflows:
+  - qc
+manage_import_declarations: false
 use_dosdps: TRUE
 dosdp_tools_options: "--obo-prefixes=true"
 namespaces:
